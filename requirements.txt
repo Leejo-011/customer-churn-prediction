@@ -1,0 +1,30 @@
+
+# Data manipulation and numerical computing
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+xgboost
+imbalanced-learn
+catboost
+
+
+# API development
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+
+# Model saving
+joblib
+
+# Testing
+pytest
+
+#kernel
+ipykernel

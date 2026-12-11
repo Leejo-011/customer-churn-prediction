@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Data files
+Data/Raw/*
+Data/Processed/*
+
+# Keep folder structure in Git
+!Data/Raw/.gitkeep
+!Data/Processed/.gitkeep
+
+# Model artifacts
+artifacts/*.joblib
+!artifacts/final_churn_estimator.joblib
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Generated model training files
+catboost_info/
