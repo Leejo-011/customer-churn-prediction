@@ -251,7 +251,7 @@ Customer Churn Prediction/
 ### Clone the repository
 
 ```bash
-git clone <>
+git clone <https://github.com/Leejo-011/customer-churn-prediction.git>
 cd "Customer Churn Prediction"
 ```
 
