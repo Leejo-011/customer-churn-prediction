@@ -408,3 +408,7 @@ Potential improvements include:
 ## 12. Author
 
 Developed as an end-to-end machine learning portfolio project, demonstrating data analysis, feature engineering, model selection, classification threshold tuning, API development, testing, and Docker-based deployment.
+
+## 13. Live Application & Screenshots
+
+URL: https://customer-churn-prediction-akoh.onrender.com
